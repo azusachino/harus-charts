@@ -1,4 +1,4 @@
 [tools]
-kubectl = "1.37"
+kubectl = "1.38"
 helm = "4.3"
 "npm:cdk8s-cli" = "2.207"
